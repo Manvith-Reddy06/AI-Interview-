@@ -12,3 +12,15 @@ This project helps users practice AI-powered mock interviews.
 cd ai-interview
 npm install
 npm run dev
+
+
+## Getting Started
+### Backend (fastAPI)
+```bash
+## create venv
+python -m venv .venv
+#start venv and app from project root
+1) .\venv\Scripts\Activate.ps1
+2) uvicorn server.main:app --reload
+
+
